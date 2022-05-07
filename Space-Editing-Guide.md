@@ -10,7 +10,7 @@ Contact Peter Edwards <[p.l.edwards@leeds.ac.uk](mailto:p.l.edwards@leeds.ac.uk)
 
 The CMS is located in the _admin_ directory of the site. You should first see the "Login with GitHub" button - when you have authenticated with the system you will be presented with the main CMS page.
 
-[[/images/metlify-cms.png|Screenshot of the initial Netlify CMS screen]]
+[[/images/netlify-cms.png|Screenshot of the initial Netlify CMS screen]]
 
 This shows a list of spaces which you can edit. Clicking on one of them will take you to the space editing form:
 
