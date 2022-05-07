@@ -9,3 +9,19 @@ Contact Peter Edwards <[p.l.edwards@leeds.ac.uk](mailto:p.l.edwards@leeds.ac.uk)
 ## Accessing the CMS
 
 The CMS is located in the _admin_ directory of the site. You should first see the "Login with GitHub" button - when you have authenticated with the system you will be presented with the main CMS page.
+
+[[/images/metlify-cms.png|Screenshot of the initial Netlify CMS screen]]
+
+This shows a list of spaces which you can edit. Clicking on one of them will take you to the space editing form:
+
+[[/images/space-editor.png|Screenshot of the main editor in Netlify CMS]]
+
+## Editing space data
+
+Some of the fields in the form are required, as they are used in the UI for something (like the location, title and opening hours) - all fields should be completed if possible. The field for the location of the space is very important and should be entered as accurately as possible.
+
+Images for spaces should all be 500px x 280px, in JPEG format, and use a compression of 70 or lower.
+
+## Adding a new space
+
+You can add a new space in the CMS, but first you will need to determine the next ID by [looking at the spaces directory of the repository](https://github.com/uol-library/spacefinder-ui/tree/main/spaces). At the time of writing, the highest numbered file in this directory was `88.json`, so the next ID will be **89**.
