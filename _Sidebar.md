@@ -1,2 +1,0 @@
-* [Development Goals]
-* [History]
