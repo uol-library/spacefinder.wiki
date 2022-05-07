@@ -4,7 +4,7 @@ Spacefinder is a Ruby on Rails web application developed by the University of Ca
 
 https://spacefinder.lib.cam.ac.uk/
 
-The application User Interface is primarily map driven. Users can filter the list of spaces based on type, noise level, facilities and atmosphere using controlled vocabularies. Spaces are sorted based on their proximity to users (if geolocation of users is possible/permitted). Details for spaces include descriptions, addresses, contact details and opening hours. 
+The application user interface has a list of spaces and shows their location on a map. Users can filter the list of spaces based on noise level, facilities and atmosphere using controlled vocabularies. Spaces are sorted based on their proximity to users (if geolocation of users is possible/permitted). Details for spaces include descriptions, addresses, contact details and opening hours. 
 
 ## What is this repository?
 
