@@ -27,7 +27,7 @@ Some key learning outcomes are as follows:
 
 Perhaps more significant than any of the above is the fact that they did not arrive at Spacefinder by gathering information on professed user need, but through ethnographic research into user behaviour. _Only by exploring and researching behaviour and experience can we develop products and services that are truly valuable to our users. Students would never have told us that they needed a space finding tool, but this project clearly proved that they did_.
 
-## Cambridge Development Goals
+## Development points identified for improving the product (2021)
 
 * Accessibility: functionality to add alt-text to images, at the point of upload and/or retrospectively 
 * Accessibility: work needed on colour and contrast (Lihua Zhu may have started some of this?) 
@@ -35,7 +35,5 @@ Perhaps more significant than any of the above is the fact that they did not arr
 * The opening hours parameters search option is the request we've had most frequently from users (students) since launch. 
 * 'Use my location' doesn't work for on iphone. Might just be the settings, unsure 
 * A small point on the UI is that the search option doesn't really function as a search. It should be able to do a text search because of the search icon, but it functions more as a filter. 
-
-Study space availability : live capacity data 
-
-Moving the product into an app format 
+* Study space availability : live capacity data 
+* Moving the product into an app format 
