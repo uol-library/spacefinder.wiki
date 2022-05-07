@@ -4,7 +4,7 @@ The intention of the pilot is to understand how students use the application and
 
 One of the consequences of running the pilot affects the use of cookies for collecting anonymous usage data for the application. Normally, the use of these cookies would adopt an opt-in strategy, where users would need to give consent before they can be used. For the pilot, an opt-out strategy will be used instead, with a warning on the cookie consent page that the application is in a pilot stage and the collection of this data is important. However, users will still be able to opt out of all cookies to comply with legislation. In a production environment, all cookies would be opt-in. 
 
-# Analytics 
+## Analytics 
 
 Google Analytics will be used to measure the following: 
 
@@ -19,4 +19,4 @@ When users leave the application, or after a few minutes (whichever is sooner), 
 
 ## Implementation 
 
-During the pilot, the site will run in GitHub using GitHub pages which will be built from a pilot branch of the repository code. This branch will contain the analytics and the poll / survey functions (which will themselves be developed in branches to allow them to be merged later). 
+During the pilot, the site will run in GitHub using GitHub pages, and will be built from a *pilot* branch of the repository code. This branch will contain the analytics and the poll / survey functions.
