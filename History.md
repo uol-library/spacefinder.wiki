@@ -30,10 +30,10 @@ Perhaps more significant than any of the above is the fact that they did not arr
 ## Development points identified for improving the product (2021)
 
 * Accessibility: functionality to add alt-text to images, at the point of upload and/or retrospectively 
-* Accessibility: work needed on colour and contrast (Lihua Zhu may have started some of this?) 
+* Accessibility: work needed on colour and contrast 
 * User interface options: filter to search for spaces 'Open now', 'Open before 9am', 'Open after 7pm'. 'Open on Sundays', etc./similar 
 * The opening hours parameters search option is the request we've had most frequently from users (students) since launch. 
-* 'Use my location' doesn't work for on iphone. Might just be the settings, unsure 
+* 'Use my location' doesn't work for on iphone.
 * A small point on the UI is that the search option doesn't really function as a search. It should be able to do a text search because of the search icon, but it functions more as a filter. 
 * Study space availability : live capacity data 
 * Moving the product into an app format 
