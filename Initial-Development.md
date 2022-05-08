@@ -9,13 +9,13 @@ These goals have been met in the [v0.1.0 release](https://github.com/uol-library
 
 ## Changes made to the original application
 
-* The major change is the decoupling of the application into User Interface and server-side components. Here, the data for all spaces is served as a single JSON file rather than using a data endpoint driven by a server-side application.
+* The major change is the decoupling of the application into user interface and server-side components. Here, the data for all spaces is served as a single JSON file rather than using a data endpoint driven by a server-side application.
 * Other parts of the application which were originally driven by AJAX calls (the loading of templates) or static pages (terms & feedback page) have been altered so all application data is preloaded into the UI.
 * Data from the original app included some user-generated content and the ability for users to add tags to spaces - this has been removed.
 
 ## Impacts of these changes
 
-The main impact is the facilitation of alternative methods to deliver the space data and the UI - this implementation uses Github Pages and Jekyll, and the editing of space data is being investigated using NetlifyCMS with these systems. 
+The main impact is the facilitation of alternative methods to deliver the space data and the UI - this implementation uses Github Pages and Jekyll, and the editing of space data is facilitated using NetlifyCMS with these systems. 
 
 * The initial load time for the application has been decreased - the payload in the Leeds version is roughly 30% of that in the original. This is down to code optimisations, lazy loading images, and the removal of Javascript libraries.
 * Rather than loading 35 spaces at a time, data for all spaces is loaded, which makes the map look much busier than it does in the live application.
