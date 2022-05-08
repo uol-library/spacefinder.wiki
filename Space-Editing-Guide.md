@@ -8,7 +8,7 @@ First you will need to have a GitHub account - [set one up here](https://github.
 
 ## Accessing the CMS
 
-The CMS is located in the _admin_ directory of the site. You should first see the "Login with GitHub" button - when you have authenticated with the system you will be presented with the main CMS page.
+The CMS is located in the _admin_ directory of the site at https://spacefinder.leeds.ac.uk/admin/. You should first see the "Login with GitHub" button - when you have authenticated with the system you will be presented with the main CMS page.
 
 [[/images/netlify-cms.png|Screenshot of the initial Netlify CMS screen]]
 
