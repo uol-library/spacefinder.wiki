@@ -10,4 +10,4 @@ The application user interface has a list of spaces and shows their location on 
 
 This repository contains a rewrite of the code in the Cambridge application's UI - the Rails app has been replaced by a single JSON data file which loads data for all spaces (instead of loading them 35 at a time) and improves filtering and searching by having all the data available and performing all these actions on the client using Javascript.
 
-The project was initiated by the University of Leeds library to explore the possibility of using the Cambridge app in Leeds, but adoption of the full Rails stack was not possible.
+The project was initiated by the University of Leeds library to explore the possibility of using the Cambridge app in Leeds, but adoption of the full Rails stack was not possible at the time.
