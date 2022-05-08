@@ -25,3 +25,12 @@ Images for spaces should all be **500px x 280px**, in **JPEG** format, and use a
 ## Adding a new space
 
 You can add a new space in the CMS, but first you will need to determine the next ID by [looking at the spaces directory of the repository](https://github.com/uol-library/spacefinder-ui/tree/main/spaces). At the time of writing, the highest numbered file in this directory was `88.json`, so the next ID will be **89**.
+
+## Making spaces live
+
+Changes in space data are not made live on the site immediately - an additional step is needed to concatenate the data to make it suitable for use by the application. This step is performed using a [GitHub action](https://github.com/uol-library/spacefinder-ui/actions) called `concat-spacefinder-data`. This action is run manually against a particular branch (in the pilot phase of the project the site will be built from the `pilot` branch), and will fail if there aren't any changes to the space data.
+
+## Editing data using git
+
+If you prefer to edit the data in a text editor, or you want to contribute in other ways to the site, you can [fork the repository](https://docs.github.com/en/get-started/quickstart/fork-a-repo), make the changes and [create a pull request](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/creating-a-pull-request) to get your changes incorporated. If you intend to make regular contributions in this way, it would be easier to add you as a Collaborator - please [create a new Issue](https://github.com/uol-library/spacefinder-ui/issues) if this is the case.
+
