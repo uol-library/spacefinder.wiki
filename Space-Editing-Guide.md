@@ -20,7 +20,10 @@ This shows a list of spaces which you can edit. Clicking on one of them will tak
 
 Some of the fields in the form are required, as they are used in the UI for something (like the location, title and opening hours) - all fields should be completed if possible. The field for the location of the space is very important and should be entered as accurately as possible.
 
-Images for spaces should all be **500px x 280px**, in **JPEG** format, and use a compression of **70 or lower**.
+Images for spaces should all be **500px x 280px**, in **JPEG** format, and use a compression of **70 or lower**. If you don't have access to an image editor, try https://freetoolonline.com/imagemagick-online.html and use the following parameters
+```
+-resize 500x280^ -gravity center -extent 500x280 -quality 70
+```
 
 ## Adding a new space
 
