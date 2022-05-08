@@ -17,7 +17,7 @@ These goals have been met in the [v0.1.0 release](https://github.com/uol-library
 
 The main impact is the facilitation of alternative methods to deliver the space data and the UI - this implementation uses Github Pages and Jekyll, and the editing of space data is being investigated using NetlifyCMS with these systems. 
 
-* The initial load time for the application has been decreased - the Cambridge version loads ~8MB of resources whereas this version loads under 2MB. This is down to code optimisations, lazy loading images, and the removal of Javascript libraries.
+* The initial load time for the application has been decreased - the payload in the Leeds version is roughly 30% of that in the original. This is down to code optimisations, lazy loading images, and the removal of Javascript libraries.
 * Rather than loading 35 spaces at a time, data for all spaces is loaded, which makes the map look much busier than it does in the live application.
 * Searching/filtering has been decoupled from the server - all this now takes place in the browser which makes the UI more responsive.
 
@@ -25,8 +25,11 @@ The main impact is the facilitation of alternative methods to deliver the space 
 
 * The main purpose of this repository is to develop the UI of the application to make it accessible. List views, single space views and filtering controls have been changed enable this (maps are considered to be exempt). Colour contrast has been improved, and conformance with WAI-ARIA added.
 * The ability to sort spaces alphabetically or by distance from the user (if geolocation services are enabled) has been added.
+* If geolocation services are enabled, the position of a user is updated as they move, and if spaces have been sorted by distance their order is updated as the user moves
 * The ability to search spaces by keyword and filter spaces by type have been added.
 * User feedback in the list view to show which search terms or filters are used, and allow them to be removed, has been added.
+* Some additional icons have been added to the custom font using [fontello](https://fontello.com/) (fontello configuration files have been added to the repository to facilitate further updates in future).
+* This version on GitHub Pages uses [NetlifyCMS](https://www.netlifycms.org/) to allow for easier editing of space data.
 
 
  
