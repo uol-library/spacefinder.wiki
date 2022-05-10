@@ -31,7 +31,7 @@ Images for spaces should all be **500px** x **280px**, in **JPEG** format, and u
 
 Locations should be as accurate as possible to identify individual rooms within buildings. If the room has a single entrance, the location should be set here, and if it has multiple entrances, it should be set to the centre of the room.
 
-If you can enter the **what3words** location, these can be more accurate - what3words locations are accurate to 3 metre squares. They can be found using a [phone based app](https://apps.apple.com/gb/app/what3words/id657878530) or through the [what3words website](https://what3words.com/). Although the map location will be used as the primary source, what3words may be used to update the map locations in future.
+If you can enter the **what3words** location, these can be more accurate - what3words locations are accurate to 3 metre squares. They can be found using a phone app for [Android](https://play.google.com/store/apps/details?id=com.what3words.android&hl=en_GB) or [iPhone](https://apps.apple.com/gb/app/what3words/id657878530) or through the [what3words website](https://what3words.com/). Although the map location will be used as the primary source, what3words may be used to update the map locations in future.
 
 ## Adding a new space
 
