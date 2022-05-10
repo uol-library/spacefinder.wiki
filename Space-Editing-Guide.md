@@ -19,7 +19,7 @@ This shows a list of spaces which you can edit. Clicking on one of them will tak
 ## Editing space data
 
 Some of the fields in the form are required, as they are used in the UI for something (like the location and title) - all fields should be completed if possible. 
-* The field for the location of the space (the map) is very important and should be entered as accurately as possible. If you can enter the location as a (what3words)[https://what3words.com/] location, enter this as well (these can be more accurate).
+* The field for the location of the space (the map) is very important and should be entered as accurately as possible. If you can enter the location as a [what3words](https://what3words.com/) location, enter this as well (these can be more accurate).
 * Make sure you enter all relevant filter properties for the space (space type, facilities, noise level, work environment, atmosphere).
 * Add opening hours for the space - 24 hour opening should be entered in the form as **from** 00:00 **to** 24:00.
 
