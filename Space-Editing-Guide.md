@@ -19,7 +19,7 @@ This shows a list of spaces which you can edit. Clicking on one of them will tak
 ## Editing space data
 
 Some of the fields in the form are required, as they are used in the UI for something (like the location and title) - all fields should be completed if possible. 
-* The field for the location of the space (the map) is very important and should be entered as accurately as possible. If you can enter the location as a [what3words](https://what3words.com/) location, enter this as well (these can be more accurate).
+* The field for the location of the space (the map) is very important and should be entered as accurately as possible.
 * Make sure you enter all relevant filter properties for the space (space type, facilities, noise level, work environment, atmosphere).
 * Add opening hours for the space - 24 hour opening should be entered in the form as **from** 00:00 **to** 24:00.
 
@@ -27,7 +27,11 @@ Images for spaces should all be **500px** x **280px**, in **JPEG** format, and u
 ```
 -resize 500x280^ -gravity center -extent 500x280 -quality 70
 ```
+## Improving the location data for spaces
 
+Locations should be as accurate as possible to identify individual rooms within buildings. If the room has a single entrance, the location should be set here, and if it has multiple entrances, it should be set to the centre of the room.
+
+If you can enter the **what3words** location, these can be more accurate - what3words locations are accurate to 3 metre squares. They can be found using a [phone based app](https://apps.apple.com/gb/app/what3words/id657878530) or through the [what3words website](https://what3words.com/). Although the map location will be used as the primary source, what3words may be used to update the map locations in future.
 
 ## Adding a new space
 
