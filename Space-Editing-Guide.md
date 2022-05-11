@@ -35,7 +35,7 @@ If you can enter the **what3words** location, these can be more accurate - what3
 
 ## Adding a new space
 
-You can add a new space in the CMS, but first you will need to determine the next ID by [looking at the spaces directory of the repository](https://github.com/uol-library/spacefinder-ui/tree/main/spaces). At the time of writing, the highest numbered file in this directory was `88.json`, so the next ID will be **89**.
+You can add a new space in the CMS, but first you will need to determine the next ID by [looking at the spaces directory of the repository](https://github.com/uol-library/spacefinder-ui/tree/main/spaces). At the time of writing, the highest numbered file in this directory was `88.json`, so the next ID will be **89**. Spaces must also have unique _slugs_ - these form part of the URL for a space and are usually based on the name of the space (turned to lower case with spaces replaced by hyphens and special characters swapped).
 
 ## Making spaces live
 
