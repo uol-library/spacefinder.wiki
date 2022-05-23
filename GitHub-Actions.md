@@ -18,4 +18,6 @@ Data from this feed is used to update data for spaces within Spacefinder using a
 
 The script looks for spaces whose `space_type` is set to "Library", then looks in the `building` field which contains either the library name or the "Worsley building" for the Health Sciences library. Existing opening hours are first compared with those in the existing data to see if they differ, and if they do, the opening hours are updated with data from the JSON feed.
 
-The script will update opening times for the current week, starting on Monday. This is the reason why it is scheduled to run on Monday morning to update data in spacefinder for the current week. The manually triggered action can be used in cases where opening hours are changed at short notice.
+The script will update opening times for the current week, starting on Monday. This is the reason why it is scheduled to run on Monday morning to update data in Spacefinder for the current week. The manually triggered action can be used in cases where opening hours are changed at short notice.
+
+After the update, the action runs `npm run concat` which will concatenate the files and commit any changes to the repository. I'm currently investigating the use of the [Git Auto Commit](https://github.com/marketplace/actions/git-auto-commit) action to further automate this process and guard against the action failing when no changes are made to the data.
