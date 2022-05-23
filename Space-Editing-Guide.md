@@ -39,7 +39,7 @@ You can add a new space in the CMS, but first you will need to determine the nex
 
 ## Making spaces live
 
-Changes in space data are not made live on the site immediately - an additional step is needed to concatenate the data to make it suitable for use by the application. This step is performed using a [GitHub action](https://github.com/uol-library/spacefinder-ui/actions) called `concat-spacefinder-data`. This action is run manually against a particular branch (in the pilot phase of the project the site will be built from the `pilot` branch), and will fail if there aren't any changes to the space data.
+Changes in space data are not made live on the site immediately - an additional step is needed to concatenate the data to make it suitable for use by the application. This step is performed using a [GitHub action](https://github.com/uol-library/spacefinder-ui/actions) called `concat-spacefinder-data`. This action is run manually against the `main` branch, and will fail if there aren't any changes to the space data.
 
 ## Editing data using git
 
