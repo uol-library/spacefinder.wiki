@@ -13,10 +13,38 @@ Google Analytics will be used to measure the following:
 * Selections of space data arising from map clicks and list clicks 
 * Use of links to external sites within the application 
 
-## Exit poll and survey 
+## User survey 
 
 When users have been on the site for 30 seconds, they will be presented with a link to a form to rate the usability, speed, quality of information and their overall experience. They will also be asked for any feedback or suggestions on how the site can be improved. 
 
 ## Implementation 
 
-During the pilot, the site will run in GitHub using GitHub pages, and will be built from a *pilot* branch of the repository code. This branch will contain the analytics and the poll / survey functions.
+During the pilot, the site will run in GitHub using GitHub Pages (powered by [jekyll](https://jekyllrb.com/)). Beyond the pilot, the site could be hosted on an alternative platform by using a GitHub Action to publish the site to a different target.
+
+## Outcomes
+
+The main purpose of the pilot is to find out:
+
+* what the appetite is among students for a mapping application which locates study spaces on campus.
+* how sudents use it: what features they use, and with what frequency they interact with Spacefinder.
+* what additional features could be considered in light of user feedback
+
+The University of Leeds already has a mapping application ([the campus map](https://www.leeds.ac.uk/campusmap)) which includes:
+
+* Cafés
+* Cultural venues
+* IT Clusters
+* Sports Centres
+* Baby changing facilities
+* Student Accomodation
+* Libraries
+* Prayer rooms
+* Disabled toilets
+* Disabled access points
+* Defibrillators
+* Public Art
+* Walks / paths (accessible route and biodiversity walk)
+
+The map also includes details of all the major buildings and faculty offices on campus.
+
+While the current campus map has a broad focus when compared to Spacefinder (whose focus is primarily on study spaces), there may be an opportunity - if Spacefinder proves successful - to use the Spacefinder application as a replacement, or to broaden the focus of Spacefinder to include more diverse information from the campus map.
