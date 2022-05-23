@@ -3,7 +3,7 @@ Concatenating space data
 
 Space data is stored in Spacefinder in a series of JSON files within the `spaces` directory. This is to enable editing of the space data using [NetlifyCMS](https://www.netlifycms.org/). The Spacefinder application loads data for the spaces as a single data file called `spaces.json` to optimise delivery of the data, so a GitHub action [concat-spacefinder-data](https://github.com/uol-library/spacefinder-ui/actions/workflows/concat.yml) was created to concatenate the data in the JSON files within the `spaces` directory to refresh this master data file. The action is manually triggered, and uses the `node.js` script `_scripts/concat.js` which is run using the command `npm run concat`.
 
-After the new data file has been generated, the action commits any changes to the repository.
+After the new data file has been generated, the action commits any changes to the repository. I'm currently investigating the use of the [Git Auto Commit](https://github.com/marketplace/actions/git-auto-commit) action to further automate this process and guard against the action failing when no changes are made to the data.
 
 Opening Hours Updates
 ---------------------
