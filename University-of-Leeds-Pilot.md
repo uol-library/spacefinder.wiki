@@ -1,4 +1,4 @@
-The intention of the pilot is to understand how students use the application and get feedback to inform any future development, with a view to rolling out the service in September 2022. The pilot will start in late May, 2022. 
+The intention of the pilot is to understand how students use the application and get feedback to inform any future development, with a view to rolling out the service in September 2022. The pilot will start on June 6th, 2022. 
 
 ## Cookies 
 
@@ -9,13 +9,13 @@ One of the consequences of running the pilot affects the use of cookies for coll
 Google Analytics will be used to measure the following: 
 
 * Page impressions / usage 
-* Interactions with filtering and search tools 
+* Interactions with filtering, geolocation and search tools 
 * Selections of space data arising from map clicks and list clicks 
 * Use of links to external sites within the application 
 
 ## Exit poll and survey 
 
-When users leave the application, or after a few minutes (whichever is sooner), they will be presented with a tool to rate the application and go on to complete a form to provide further information if they choose to. 
+When users have been on the site for 30 seconds, they will be presented with a link to a form to rate the usability, speed, quality of information and their overall experience. They will also be asked for any feedback or suggestions on how the site can be improved. 
 
 ## Implementation 
 
