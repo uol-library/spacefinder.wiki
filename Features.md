@@ -26,7 +26,7 @@ The main impact is the facilitation of alternative methods to deliver the space 
 * The main purpose of this repository is to develop the UI of the application to make it accessible. List views, single space views and filtering controls have been changed enable this (maps are considered to be exempt). Colour contrast has been improved, and conformance with WAI-ARIA added.
 * The ability to sort spaces alphabetically or by distance from the user (if geolocation services are enabled) has been added.
 * If geolocation services are enabled, the position of a user is updated as they move, and if spaces have been sorted by distance their order is updated as the user moves
-* The ability to search spaces by keyword and filter spaces by type have been added.
+* The ability to search spaces by keyword, filter spaces to show only those currently open, and filter spaces by type has been added.
 * User feedback in the list view to show which search terms or filters are used, and allow them to be removed, has been added.
 * Some additional icons have been added to the custom font using [fontello](https://fontello.com/) (fontello configuration files have been added to the repository to facilitate further updates in future).
 * This version on GitHub Pages uses [NetlifyCMS](https://www.netlifycms.org/) to allow for easier editing of space data.
