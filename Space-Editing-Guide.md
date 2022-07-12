@@ -33,9 +33,9 @@ Locations should be as accurate as possible to identify individual rooms within 
 
 If you can enter the **what3words** location, these can be more accurate - what3words locations are accurate to 3 metre squares. They can be found using a phone app for [Android](https://play.google.com/store/apps/details?id=com.what3words.android&hl=en_GB) or [iPhone](https://apps.apple.com/gb/app/what3words/id657878530) or through the [what3words website](https://what3words.com/). Although the map location will be used as the primary source, what3words may be used to update the map locations in future.
 
-## Adding a new space
+## Deleting spaces and adding new spaces
 
-You can add a new space in the CMS, but first you will need to determine the next ID by [looking at the spaces directory of the repository](https://github.com/uol-library/spacefinder-ui/tree/main/spaces). At the time of writing, the highest numbered file in this directory was `88.json`, so the next ID will be **89**. Spaces must also have unique _slugs_ - these form part of the URL for a space and are usually based on the name of the space (turned to lower case with spaces replaced by hyphens and special characters swapped).
+The CMS cannot be used to add or delete spaces - this must be done either in the GitHub UI or by cloning the repository, making changes and issuing a pull request. When adding a new space, first determine the next ID by [looking at the spaces directory of the repository](https://github.com/uol-library/spacefinder-ui/tree/main/spaces). At the time of writing, the highest numbered file in this directory was `91.json`, so the next ID will be **92**. Spaces must also have unique _slugs_ - these form part of the URL for a space and are usually based on the name of the space (turned to lower case with spaces replaced by hyphens and special characters swapped).
 
 ## Making spaces live
 
