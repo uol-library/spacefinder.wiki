@@ -22,10 +22,15 @@ The script will update opening times for the current week, starting on Monday. T
 
 After the update, the action runs `npm run concat` which will concatenate the files and commit any changes to the repository (if any changes have been made).
 
-Scheduled Tasks (cron)
-----------------------
+Scheduled Tasks
+---------------
 
-Updates on space data can be scheduled by adding instructions to `_data/crontab.json`. This file contains jobs which are identified by dates - each job contains multiple updates, and the updates are carried out at 4:05am each day.
+Updates on space data can be scheduled by adding instructions to `_data/crontab.json`. This file contains jobs represented by JSON objects with a date (`d-m-yyyy`) and `updates` array.
+
+Updates match spaces on whatever field is specified in the `match` property of an update, with the value given in the `term` property of the update. This way, multiple spaces can be matched to update them with the same information.
+
+Updates can be carried out on a single field or multiple fields for each space matched - single fields use the properties `field` and `value`, multiple fields use the properties `fields` and `values` (which must be identically sized arrays).
+
 ```json
 {
     "jobs": [
@@ -33,7 +38,8 @@ Updates on space data can be scheduled by adding instructions to `_data/crontab.
             "date": "13-7-2022",
             "updates": [
                 {
-                    "title": "Worsley Building - 11.006 (LIDA cluster)",
+                    "match": "title",
+                    "term": "Worsley Building - 11.006 (LIDA cluster)",
                     "field": "published",
                     "value": true
                 }
@@ -42,6 +48,6 @@ Updates on space data can be scheduled by adding instructions to `_data/crontab.
     ]
 }
 ```
-This example will publish the space with the title "Worsley Building - 11.006 (LIDA cluster)" on the 13th July 2022. Each update requires a space title, the name of the field to be updated, and the new value to assign to the field.
+This example will publish the space with the title "Worsley Building - 11.006 (LIDA cluster)" on the 13th July 2022.
 
 These tasks are enabled using the Github Action [cron-updates](https://github.com/uol-library/spacefinder-ui/actions/workflows/cronUpdates.yml) which calls the `node.js` script `_scripts/cron.js`, run using the command `npm run crontab`. This script loads the data file and performs any scheduled updates then runs `npm run concat` and commits any changes to the repository (if any changes have been made).
