@@ -12,6 +12,14 @@ The use of marker clustering to allow the initial display of the map to be zoome
 
 **Deadline: End August 2022**
 
+Refactor Javascript
+-------------------
+The Javascript has been developed for this application in a modular way, but does not currently use ECMAScript modules (ESM). Little effort is required to use these, and it would be trpaid in the ability to use webpack and babel to transpile, polyfill, minify and bundle Javascript to increase browser support and performance. Some parts of the application rely on knowledge of the metadata schema for spaces - this could easily be facotred out of the application by the inclusion of templates.
+
+**Deadline: End December 2022**
+
 Release version 1.0
 -------------------
 This repository is unusual in that it contains both the code for spacefinder and the data for the application, which together produce https://spacefinder.leeds.ac.uk. Version 1.0.0 of spacefinder will be only code, with configuration, data and other assets removed to enable its use as a template to develop different versions of the application using different taxonomies and different data schemas.
+
+**Deadline: End December 2022**
