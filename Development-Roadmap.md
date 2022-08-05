@@ -14,7 +14,7 @@ The use of marker clustering to allow the initial display of the map to be zoome
 
 Refactor Javascript
 -------------------
-The Javascript has been developed for this application in a modular way, but does not currently use ECMAScript modules (ESM). Little effort is required to use ESM, and it would result in the ability to use webpack and babel to transpile, polyfill, minify and bundle Javascript to increase browser support and performance. Some parts of the application rely on knowledge of the metadata schema for spaces - this will be facrored out of the application so any metadata schema can be used.
+The Javascript has been developed for this application in a modular way, but does not currently use ECMAScript modules (ESM). Little effort is required to use ESM, and it would result in the ability to use [webpack](https://webpack.js.org/) and [babel](https://babeljs.io/) to transpile, polyfill, minify and bundle Javascript to increase browser support and performance. Some parts of the application rely on knowledge of the metadata schema for spaces - this will be facrored out of the application so any metadata schema can be used.
 
 **Deadline: End September 2022**
 
