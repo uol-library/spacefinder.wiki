@@ -1,6 +1,6 @@
 ## What is Spacefinder?
 
-Spacefinder is a Ruby on Rails web application developed by the University of Cambridge. It uses a postgreql database to store details for 213 _spaces_ in Cambridge which students may wish to use for study or to meet with others. These range from Bars and pubs to the University’s own coffee shops and libraries. 
+Spacefinder is a Ruby on Rails web application developed by the University of Cambridge. It uses a PostgreSQL database to store details for 213 _spaces_ in Cambridge which students may wish to use for study or to meet with others. These range from Bars and pubs to the University’s own coffee shops and libraries. 
 
 https://spacefinder.lib.cam.ac.uk/
 
@@ -8,6 +8,6 @@ The application user interface has a list of spaces and shows their location on 
 
 ## What is this repository?
 
-This repository contains a rewrite of the code in the Cambridge application's UI - the Rails app has been replaced by a single JSON data file which loads data for all spaces (instead of loading them 35 at a time) and improves filtering and searching by having all the data available and performing all these actions on the client using Javascript.
+This repository contains a rewrite of the code in the Cambridge application's UI - the Rails app has been replaced by two JSON data files which load data for all spaces (instead of loading them 35 at a time) and improves filtering and searching by having all the data available and performing all these actions on the client using Javascript.
 
 The project was initiated by the University of Leeds library to explore the possibility of using the Cambridge app in Leeds, but adoption of the full Rails stack was not possible at the time.
