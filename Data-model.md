@@ -8,7 +8,7 @@ These are property/value pairs which exist in the current schema and have a dire
 
 ### Existing Data Model
 
-```
+```json
 {
     "id": 1,
     "title": "Baines Wing Café",
@@ -27,7 +27,7 @@ These are property/value pairs which exist in the current schema and have a dire
 
 These properties of the original Spacefinder data model can be mapped directly to [Place](https://schema.org/Place) properties. 
 
-```
+```json
 {
     "@context": "https://schema.org",
     "@type": "Place",
@@ -55,7 +55,7 @@ There are a few different classes of feature used in the current data model, rel
 
 ### Facilities data model
 
-```
+```json
     "facilities": [
         "food_drink",
         "daylight",
@@ -76,7 +76,7 @@ There are a few different classes of feature used in the current data model, rel
 
 Each facility is represented by a [LocationFeatureSpecification](https://schema.org/LocationFeatureSpecification). The [alternateName](https://schema.org/alternateName) property is used here to provide an alias for the facility which can be used in forms and CSS classes.
 
-```
+```json
 "amenityFeature": [
     { 
         "@type": "LocationFeatureSpecification",
@@ -153,21 +153,6 @@ Each facility is represented by a [LocationFeatureSpecification](https://schema.
 ]
 ```
 
-
-```
-    "work": [
-        "close",
-        "friends",
-        "group"
-    ],
-    "atmosphere": [
-        "relaxed",
-        "social",
-        "friendly",
-        "modern"
-    ]
-}
-```
 ## Geographical Location Information
 
 * The original data model encapsulated the locations as [GeoJSON](https://geojson.org/), which can represent Points, Lines, Polygons, and multiple instances of these features.
@@ -175,7 +160,7 @@ Each facility is represented by a [LocationFeatureSpecification](https://schema.
 
 ### Original Data Model
 
-```
+```json
     "location": "{\"type\":\"Point\",\"coordinates\":[-1.553855264,53.80745464]}",
 ```
 
@@ -203,7 +188,7 @@ Whereas more complex features are described by a [GeoShape](https://schema.org/G
 
 ### Original Data Model
 
-```
+```json
     "floor": "Ground floor",
     "building": "Baines Wing",
     "address": "University of Leeds, LS2 9JT",
@@ -212,7 +197,7 @@ Whereas more complex features are described by a [GeoShape](https://schema.org/G
 ### Schema.org model
 
 
-```
+```json
   "address": {
     "@type": "PostalAddress",
     "addressLocality": "University of Leeds",
@@ -226,7 +211,8 @@ Whereas more complex features are described by a [GeoShape](https://schema.org/G
 ## Opening Hours
 
 ### Original Data Model
-```
+
+```json
 "opening_hours": {
     "monday": {
         "open": true,
@@ -265,11 +251,13 @@ Whereas more complex features are described by a [GeoShape](https://schema.org/G
     }
 },
 ```
-### Schema.org model
+
+### Schema.org model - openingHoursSpecification
 
 * This does not explicitly cover closing times, so some additional processing is required to determine the open or closed status of a space
 * The time specification is `hh:mm:ss`, which will need parsing to get the format currently used in the application
-```
+
+```json
 "openingHoursSpecification": [
     {
       "@type": "OpeningHoursSpecification",
@@ -325,5 +313,19 @@ I can't find any equivalence for these properties in schema.org
     "url_text": "Visit the Baines Wing Café web site",
     "phone_text": "",
     "space_type": "Café"
+}
+```
+```
+    "work": [
+        "close",
+        "friends",
+        "group"
+    ],
+    "atmosphere": [
+        "relaxed",
+        "social",
+        "friendly",
+        "modern"
+    ]
 }
 ```
