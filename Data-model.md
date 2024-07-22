@@ -18,14 +18,14 @@ These are property/value pairs which exist in the current schema and have a dire
     "imagealt": "Interior photograph of the Baines Wing Café showing students seated at a round table in front of the serving area and chiller cabinets",
     "url": "https://gfal.leeds.ac.uk/where-to-eat/cafes/baineswing/",
     "campusmap_url": "https://www.leeds.ac.uk/campusmap?location=18467",
+    "access": "Anyone (public)",
     "phone_number": "",
-
 }
 ```
 
 ### Using schema.org's Place
 
-These properties of the original Spacefinder data model can be mapped directly to [Place](https://schema.org/Place) properties. 
+These properties of the original Spacefinder data model can be mapped directly to [Place](https://schema.org/Place) properties - although the `image url` and `alt text` is now described in an [ImageObject](https://schema.org/ImageObject). 
 
 ```json
 {
@@ -42,8 +42,6 @@ These properties of the original Spacefinder data model can be mapped directly t
     },
     "url": "https://gfal.leeds.ac.uk/where-to-eat/cafes/baineswing/",
     "sameAs": "https://www.leeds.ac.uk/campusmap?location=18467",
-    "campusmap_ref": "58",
-    "email_address": "gfal@leeds.ac.uk",
     "publicAccess": true,
     "telephone": ""
 }
@@ -292,6 +290,33 @@ Whereas more complex features are described by a [GeoShape](https://schema.org/G
 }
 ```
 
+## Tags / Keywords
+
+Tags are currently used sparingly in Spacefinder, but could be used to describe some of the existing filters, e.g. noise levels, atmosphere, work environment.
+
+### Existing schema
+
+```
+    "noise": "Animated discussion",
+    "work": [
+        "close",
+        "friends",
+        "group"
+    ],
+    "atmosphere": [
+        "relaxed",
+        "social",
+        "friendly",
+        "modern"
+    ]
+```
+
+### Using keywords
+
+```json
+"keywords": "Animated discussion,Where others are working,With friends,On a group project,Relaxed,Social,Friendly,Modern"
+```
+
 ## Remaining properties
 
 I can't find any equivalence for these properties in schema.org
@@ -300,13 +325,10 @@ I can't find any equivalence for these properties in schema.org
 {
     "campusmap_ref": "58",
     "email_address": "gfal@leeds.ac.uk",
-    "access": "Anyone (public)",
     "disabled_access": true,
     "twitter_screen_name": "GreatFoodLeeds",
     "facebook_url": "https://www.facebook.com/greatfoodleeds",
-    "tags": [],
     "what3words": "///toned.duty.fats.",
-    "noise": "Animated discussion",
     "restricted": false,
     "restriction": "",
     "published": true,
