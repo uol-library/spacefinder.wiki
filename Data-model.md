@@ -1,13 +1,21 @@
+## Introduction
+
+The data model employed in spacefinder was taken largely from the one employed by Cambridge in the original application. This was an essentially flat JSON data structure consisting of key-value pairs, with a few keys represented by multiple values (arrays). This documents outlines the intersections between this data model and the schema.org [Place](https://schema.org/Place) schema, in an attempt to model the data for spaces within the application using JSON-LD.
+
 ## General Information
+
+These are property/value pairs which exist in the current schema and have a direct correspondence with properties in the [Place](https://schema.org/Place) schema.
+
+### Existing Data Model
 
 ```
 {
     "id": 1,
     "title": "Baines Wing Café",
     "description": "Situated between the School of Healthcare and the Great Hall, Baines Wing Café has a large seating area including its own secluded courtyard which is perfect to enjoy the sunny weather.\n\nMixture of group seating around tables, sofas and some high level desking with 6 workstations.",
+    "slug": "baines-wing-cafe",
     "image": "/assets/photos/Baines-Wing-Cafe.jpg",
     "imagealt": "Interior photograph of the Baines Wing Café showing students seated at a round table in front of the serving area and chiller cabinets",
-    "slug": "baines-wing-cafe",
     "location": "{\"type\":\"Point\",\"coordinates\":[-1.553855264,53.80745464]}",
     "restriction": "",
     "campusmap_url": "https://www.leeds.ac.uk/campusmap?location=18467",
@@ -29,6 +37,46 @@
     "space_type": "Café",
 }
 ```
+
+### Using schema.org's Place
+
+Some properties of the original spacefinder data model can be mapped directy to [Place](https://schema.org/Place) properties. 
+
+```
+{
+    "@context": "https://schema.org",
+    "@type": "Place",
+    "identifier": "https://spacefinder.leeds.ac.uk/spaces/1",
+    "name": "Baines Wing Café",
+    "description": "Situated between the School of Healthcare and the Great Hall, Baines Wing Café has a large seating area including its own secluded courtyard which is perfect to enjoy the sunny weather.\n\nMixture of group seating around tables, sofas and some high level desking with 6 workstations.",
+    "alternateName": "baines-wing-cafe",
+    "image": {
+        "@type": "ImageObject",
+        "contentUrl": "/assets/photos/Baines-Wing-Cafe.jpg",
+        "description": "Interior photograph of the Baines Wing Café showing students seated at a round table in front of the serving area and chiller cabinets"
+    },
+    "url": "https://gfal.leeds.ac.uk/where-to-eat/cafes/baineswing/",
+    "sameAs": "https://www.leeds.ac.uk/campusmap?location=18467",
+    "campusmap_ref": "58",
+    "email_address": "gfal@leeds.ac.uk",
+    "[publicAccess](https://schema.org/publicAccess)": true,
+    "disabled_access": true,
+    "restriction": "",
+    "twitter_screen_name": "GreatFoodLeeds",
+    "facebook_url": "https://www.facebook.com/greatfoodleeds",
+    "tags": [],
+    "what3words": "///toned.duty.fats.",
+    "noise": "Animated discussion",
+    "phone_number": "",
+    "restricted": false,
+    "published": true,
+    "url_text": "Visit the Baines Wing Café web site",
+    "phone_text": ""
+    "space_type": "Café",
+}
+
+```
+
 ## Features
 
 There are a few different classes of feature used in the current data model, relating to noise levels, atmosphere, suitability for different study types and amenities available. The easiest to map to schema.org are the `facilities`, using [amenityFeature](https://schema.org/amenityFeature).
@@ -151,7 +199,7 @@ Each facility is represented by a [LocationFeatureSpecification](https://schema.
 ## Geographical Location Information
 
 * The original data model encapsulated the locations as [GeoJSON](https://geojson.org/), which can represent Points, Lines, Polygons, and multiple instances of these features.
-* Schema.org represents Points as [GeoCoordinates](https://schema.org/GeoCoordinates), whereas other types can be represented as [GeoShape](https://schema.org/GeoShape)s
+* Schema.org represents Points as [GeoCoordinates](https://schema.org/GeoCoordinates), whereas other types (box, circle, line and polygon) can be represented by a [GeoShape](https://schema.org/GeoShape)
 
 ### Original Data Model
 
@@ -161,14 +209,18 @@ Each facility is represented by a [LocationFeatureSpecification](https://schema.
 
 ### Schema.org Data Model
 
+A Point, or marker is described by [GeoCoordinates](https://schema.org/GeoCoordinates)
 ```json
-/* Point */
 "geo": {
     "@type": "GeoCoordinates",
     "latitude": "53.80745464",
     "longitude": "-1.553855264"
 }
-/* Polygon */
+```
+
+Whereas more complex features are described by a [GeoShape](https://schema.org/GeoShape)
+
+```json
 "geo": {
     "@type": "GeoShape",
     "polygon": "17.052154541015,42.984695434571 17.108459472656,42.969589233399 17.140045166015,42.962722778321 17.166137695312,42.942123413087 17.181243896484,42.929763793946 17.212829589844,42.922897338868 17.208709716797,42.898178100587 17.177124023437,42.898178100587 17.090606689453,42.895431518555 16.964263916015,42.911911010743 16.839294433594,42.87208557129 16.833801269531,42.888565063477 16.732177734375,42.895431518555 16.725311279297,42.892684936524 16.670379638672,42.910537719727 16.656646728515,42.896804809571 16.618194580078,42.927017211915 16.658020019531,42.95997619629 16.658020019531,42.962722778321 16.603088378906,43.001174926758 16.658020019531,43.008041381837 16.857147216797,42.979202270508 17.052154541015,42.984695434571"
