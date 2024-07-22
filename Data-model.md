@@ -16,25 +16,10 @@ These are property/value pairs which exist in the current schema and have a dire
     "slug": "baines-wing-cafe",
     "image": "/assets/photos/Baines-Wing-Cafe.jpg",
     "imagealt": "Interior photograph of the Baines Wing Café showing students seated at a round table in front of the serving area and chiller cabinets",
-    "location": "{\"type\":\"Point\",\"coordinates\":[-1.553855264,53.80745464]}",
-    "restriction": "",
-    "campusmap_url": "https://www.leeds.ac.uk/campusmap?location=18467",
     "url": "https://gfal.leeds.ac.uk/where-to-eat/cafes/baineswing/",
-    "campusmap_ref": "58",
-    "email_address": "gfal@leeds.ac.uk",
-    "access": "Anyone (public)",
-    "disabled_access": true,
-    "twitter_screen_name": "GreatFoodLeeds",
-    "facebook_url": "https://www.facebook.com/greatfoodleeds",
-    "tags": [],
-    "what3words": "///toned.duty.fats.",
-    "noise": "Animated discussion",
+    "campusmap_url": "https://www.leeds.ac.uk/campusmap?location=18467",
     "phone_number": "",
-    "restricted": false,
-    "published": true,
-    "url_text": "Visit the Baines Wing Café web site",
-    "phone_text": ""
-    "space_type": "Café",
+
 }
 ```
 
@@ -59,7 +44,8 @@ Some properties of the original spacefinder data model can be mapped directy to 
     "sameAs": "https://www.leeds.ac.uk/campusmap?location=18467",
     "campusmap_ref": "58",
     "email_address": "gfal@leeds.ac.uk",
-    "[publicAccess](https://schema.org/publicAccess)": true,
+    "publicAccess": true,
+    "telephone": ""
     "disabled_access": true,
     "restriction": "",
     "twitter_screen_name": "GreatFoodLeeds",
@@ -76,7 +62,6 @@ Some properties of the original spacefinder data model can be mapped directy to 
 }
 
 ```
-
 ## Features
 
 There are a few different classes of feature used in the current data model, relating to noise levels, atmosphere, suitability for different study types and amenities available. The easiest to map to schema.org are the `facilities`, using [amenityFeature](https://schema.org/amenityFeature).
@@ -330,3 +315,28 @@ Whereas more complex features are described by a [GeoShape](https://schema.org/G
       "closes":  "15:00:00"
     }
 }
+```
+
+## Remaining properties
+
+I can't find any equivalence for these properties in schema.org
+
+```json
+{
+    "campusmap_ref": "58",
+    "email_address": "gfal@leeds.ac.uk",
+    "access": "Anyone (public)",
+    "disabled_access": true,
+    "twitter_screen_name": "GreatFoodLeeds",
+    "facebook_url": "https://www.facebook.com/greatfoodleeds",
+    "tags": [],
+    "what3words": "///toned.duty.fats.",
+    "noise": "Animated discussion",
+    "restricted": false,
+    "restriction": "",
+    "published": true,
+    "url_text": "Visit the Baines Wing Café web site",
+    "phone_text": "",
+    "space_type": "Café"
+}
+```
