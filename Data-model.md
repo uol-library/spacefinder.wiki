@@ -2,7 +2,7 @@
 
 The data model employed in spacefinder was taken largely from the one employed by Cambridge in the original application. This was an essentially flat JSON data structure consisting of key-value pairs, with a few keys represented by multiple values (arrays). This documents outlines the intersections between this data model and the schema.org [Place](https://schema.org/Place) schema, in an attempt to model the data for spaces within the application using JSON-LD.
 
-## General Information
+## Core Information
 
 These are property/value pairs which exist in the current schema and have a direct correspondence with properties in the [Place](https://schema.org/Place) schema.
 
@@ -25,7 +25,7 @@ These are property/value pairs which exist in the current schema and have a dire
 
 ### Using schema.org's Place
 
-Some properties of the original spacefinder data model can be mapped directy to [Place](https://schema.org/Place) properties. 
+These properties of the original Spacefinder data model can be mapped directly to [Place](https://schema.org/Place) properties. 
 
 ```
 {
@@ -46,19 +46,6 @@ Some properties of the original spacefinder data model can be mapped directy to 
     "email_address": "gfal@leeds.ac.uk",
     "publicAccess": true,
     "telephone": ""
-    "disabled_access": true,
-    "restriction": "",
-    "twitter_screen_name": "GreatFoodLeeds",
-    "facebook_url": "https://www.facebook.com/greatfoodleeds",
-    "tags": [],
-    "what3words": "///toned.duty.fats.",
-    "noise": "Animated discussion",
-    "phone_number": "",
-    "restricted": false,
-    "published": true,
-    "url_text": "Visit the Baines Wing Café web site",
-    "phone_text": ""
-    "space_type": "Café",
 }
 
 ```
