@@ -319,7 +319,7 @@ Tags are currently used sparingly in Spacefinder, but could be used to describe 
 
 ## Remaining properties
 
-I can't find any equivalence for these properties in schema.org
+I can't find any equivalence for these properties in schema.org in the [Place](https://schema.org/Place) schema
 
 ```json
 {
@@ -337,4 +337,4 @@ I can't find any equivalence for these properties in schema.org
     "space_type": "Café"
 }
 ```
-Maybe add them as additionalProperty
+
