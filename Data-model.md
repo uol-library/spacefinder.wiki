@@ -1,8 +1,19 @@
 ## Introduction
 
-The data model employed in spacefinder was taken largely from the one employed by Cambridge in the original application. This was an essentially flat JSON data structure consisting of key-value pairs, with a few keys represented by multiple values (arrays). This documents outlines the intersections between this data model and the schema.org [Place](https://schema.org/Place) schema, in an attempt to model the data for spaces within the application using JSON-LD.
+The data model employed in spacefinder was taken largely from the one employed by Cambridge in the original application. This was an essentially flat JSON data structure consisting of key-value pairs, with a few keys represented by multiple values (arrays). This document outlines the intersections between this data model and the schema.org [Article](https://schema.org/Article) and [Place](https://schema.org/Place) schemas, in an attempt to model the data for spaces within the application using JSON-LD.
 
-## Core Information
+## Article information
+
+```json
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "creativeWorkStatus": [Draft or Published]
+  "contentLocation": [Place]
+}
+```
+
+## Core Place Information
 
 These are property/value pairs which exist in the current schema and have a direct correspondence with properties in the [Place](https://schema.org/Place) schema.
 
