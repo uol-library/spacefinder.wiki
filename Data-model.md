@@ -287,7 +287,7 @@ Whereas more complex features are described by a [GeoShape](https://schema.org/G
       "opens":  "08:30:00",
       "closes":  "15:00:00"
     }
-}
+]
 ```
 
 ## Tags / Keywords
@@ -337,17 +337,4 @@ I can't find any equivalence for these properties in schema.org
     "space_type": "Café"
 }
 ```
-```
-    "work": [
-        "close",
-        "friends",
-        "group"
-    ],
-    "atmosphere": [
-        "relaxed",
-        "social",
-        "friendly",
-        "modern"
-    ]
-}
-```
+Maybe add them as additionalProperty
