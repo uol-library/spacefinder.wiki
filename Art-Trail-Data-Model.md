@@ -4,7 +4,7 @@ The data model employed in the Art Trail can use the schema.org [Article](https:
 
 ## Schema
 
-As each block of data relating to a work of art could be classified as an [Article](https://schema.org/Article) about that work, this seems the best choice for the class, with the [mainEntity](https://schema.org/mainEntity) being the [VisualArtwork](https://schema.org/VisualArtwork), and the location of that work specified as a [Place](https://schema.org/Place) in its [spatial](https://schema.org/spatial) property.
+Each block of data relating to a work of art could be classified as an [Article](https://schema.org/Article) about that work, this seems the best choice for the class, with the [mainEntity](https://schema.org/mainEntity) being the [VisualArtwork](https://schema.org/VisualArtwork), and the location of that work specified as a [Place](https://schema.org/Place) in its [spatial](https://schema.org/spatial) property.
 
 ```json
 {
