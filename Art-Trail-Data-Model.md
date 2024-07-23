@@ -15,7 +15,6 @@ Each block of data relating to a work of art could be classified as an [Article]
         "@type": "VisualArtwork",
         "name": "",
         "description": "",
-        /* can have multiple images in an array */
         "image": {
             "@type": "ImageObject",
             "contentUrl": "",
