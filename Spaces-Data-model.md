@@ -330,7 +330,7 @@ Tags are currently used sparingly in Spacefinder, but could be used to describe 
 
 ## Remaining properties
 
-I can't find any equivalence for these properties in schema.org in the [Place](https://schema.org/Place) schema, but it may be better to use more specific schemas for places (such as [Library](https://schema.org/Library), [CollegeOrUniversity](https://schema.org/CollegeOrUniversity), [LandmarksOrHistoricalBuildings](https://schema.org/LandmarksOrHistoricalBuildings)) as they tend to include more properties, having inherited them from other schemas (such as [Email](https://schema.org/email)).
+I can't find any equivalence for these properties in schema.org in the [Place](https://schema.org/Place) schema, but it may be better to use more specific schemas for places (such as [Library](https://schema.org/Library), [CollegeOrUniversity](https://schema.org/CollegeOrUniversity), [LandmarksOrHistoricalBuildings](https://schema.org/LandmarksOrHistoricalBuildings), [CafeOrCoffeeShop](https://schema.org/CafeOrCoffeeShop)) as they tend to include more properties, having inherited them from other schemas (such as [Email](https://schema.org/email)).
 
 ```json
 {
