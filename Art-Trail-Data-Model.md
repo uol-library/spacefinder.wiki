@@ -1,0 +1,334 @@
+## Introduction
+
+The data model employed in the Art Trail can use the schema.org [Article](https://schema.org/Article), [VisualArtwork](https://schema.org/VisualArtwork) and v schemas, for the location of art works within the application using JSON-LD.
+
+## Article information
+
+As each block of data relating to a work of art could be classified as an [Article](https://schema.org/Article) about that work, this seems the best choice for the class, with the [mainEntity](https://schema.org/mainEntity) being the [VisualArtwork](https://schema.org/VisualArtwork), and the location of that work specified as a [Place](https://schema.org/Place) in its [spatial](https://schema.org/spatial) property. This allows the application to use (creativeWorkStatus)[https://schema.org/creativeWorkStatus] to describe whether the work is published.
+
+```json
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "creativeWorkStatus": "Draft|Published"
+  "mainEntity": "[VisualArtwork]"
+}
+```
+
+## Core Information for schema.org's VisualArtwork
+
+
+### Using schema.org's Place as the spatial property
+
+The location of works on the Art Trail can be mapped directly to [Place](https://schema.org/Place) properties.
+
+```json
+"spatial": {
+    "@type": "Place",
+    "identifier": "https://spacefinder.leeds.ac.uk/spaces/1",
+    "name": "Baines Wing Café",
+    "description": "Situated between the School of Healthcare and the Great Hall, Baines Wing Café has a large seating area including its own secluded courtyard which is perfect to enjoy the sunny weather.\n\nMixture of group seating around tables, sofas and some high level desking with 6 workstations.",
+    "alternateName": "baines-wing-cafe",
+    "image": {
+        "@type": "ImageObject",
+        "contentUrl": "/assets/photos/Baines-Wing-Cafe.jpg",
+        "description": "Interior photograph of the Baines Wing Café showing students seated at a round table in front of the serving area and chiller cabinets"
+    },
+    "url": "https://gfal.leeds.ac.uk/where-to-eat/cafes/baineswing/",
+    "sameAs": "https://www.leeds.ac.uk/campusmap?location=18467",
+    "publicAccess": true,
+    "telephone": ""
+}
+
+```
+## Features
+
+There are a few different classes of feature used in the current data model, relating to noise levels, atmosphere, suitability for different study types and amenities available. The easiest to map to schema.org are the `facilities`, using [amenityFeature](https://schema.org/amenityFeature).
+
+### Facilities data model
+
+```json
+    "facilities": [
+        "food_drink",
+        "daylight",
+        "views",
+        "signal",
+        "outdoor_seating",
+        "toilets",
+        "refreshments",
+        "computers",
+        "sockets",
+        "wheelchair_accessible",
+        "bike_racks",
+        "gender_neutral_toilets"
+    ],
+```
+
+### Facilities as amenityFeatures
+
+Each facility is represented by a [LocationFeatureSpecification](https://schema.org/LocationFeatureSpecification). The [alternateName](https://schema.org/alternateName) property is used here to provide an alias for the facility which can be used in forms and CSS classes.
+
+```json
+"amenityFeature": [
+    { 
+        "@type": "LocationFeatureSpecification",
+        "name": "Food & drink allowed",
+        "alternateName": "food_drink",
+        "value": true
+    },
+    { 
+        "@type": "LocationFeatureSpecification",
+        "name": "Natural daylight",
+        "alternateName": "daylight",
+        "value": true
+    },
+    { 
+        "@type": "LocationFeatureSpecification",
+        "name": "Attractive views out of the window",
+        "alternateName": "views",
+        "value": true
+    },
+    { 
+        "@type": "LocationFeatureSpecification",
+        "name": "Phone signal",
+        "alternateName": "signal",
+        "value": true
+    },
+    { 
+        "@type": "LocationFeatureSpecification",
+        "name": "Outdoor seating",
+        "alternateName": "outdoor_seating",
+        "value": true
+    },
+    { 
+        "@type": "LocationFeatureSpecification",
+        "name": "Toilets nearby",
+        "alternateName": "toilets",
+        "value": true
+    },
+    { 
+        "@type": "LocationFeatureSpecification",
+        "name": "Close to refreshments",
+        "alternateName": "refreshments",
+        "value": true
+    },
+    { 
+        "@type": "LocationFeatureSpecification",
+        "name": "Computers",
+        "alternateName": "computers",
+        "value": true
+    },
+    { 
+        "@type": "LocationFeatureSpecification",
+        "name": "Plug Sockets",
+        "alternateName": "sockets",
+        "value": true
+    },
+    { 
+        "@type": "LocationFeatureSpecification",
+        "name": "Wheelchair accessible",
+        "alternateName": "wheelchair_accessible",
+        "value": true
+    },
+    { 
+        "@type": "LocationFeatureSpecification",
+        "name": "Bike racks",
+        "alternateName": "bike_racks",
+        "value": true
+    },
+    { 
+        "@type": "LocationFeatureSpecification",
+        "name": "Gender neutral toilets",
+        "alternateName": "gender_neutral_toilets",
+        "value": true
+    },
+]
+```
+
+## Geographical Location Information
+
+* The original data model encapsulated the locations as [GeoJSON](https://geojson.org/), which can represent Points, Lines, Polygons, and multiple instances of these features.
+* Schema.org represents Points as [GeoCoordinates](https://schema.org/GeoCoordinates), whereas other types (box, circle, line and polygon) can be represented by a [GeoShape](https://schema.org/GeoShape)
+
+### Original Data Model
+
+```json
+    "location": "{\"type\":\"Point\",\"coordinates\":[-1.553855264,53.80745464]}",
+```
+
+### Schema.org Data Model
+
+A Point, or marker is described by [GeoCoordinates](https://schema.org/GeoCoordinates)
+```json
+"geo": {
+    "@type": "GeoCoordinates",
+    "latitude": "53.80745464",
+    "longitude": "-1.553855264"
+}
+```
+
+Whereas more complex features are described by a [GeoShape](https://schema.org/GeoShape)
+
+```json
+"geo": {
+    "@type": "GeoShape",
+    "polygon": "17.052154541015,42.984695434571 17.108459472656,42.969589233399 17.140045166015,42.962722778321 17.166137695312,42.942123413087 17.181243896484,42.929763793946 17.212829589844,42.922897338868 17.208709716797,42.898178100587 17.177124023437,42.898178100587 17.090606689453,42.895431518555 16.964263916015,42.911911010743 16.839294433594,42.87208557129 16.833801269531,42.888565063477 16.732177734375,42.895431518555 16.725311279297,42.892684936524 16.670379638672,42.910537719727 16.656646728515,42.896804809571 16.618194580078,42.927017211915 16.658020019531,42.95997619629 16.658020019531,42.962722778321 16.603088378906,43.001174926758 16.658020019531,43.008041381837 16.857147216797,42.979202270508 17.052154541015,42.984695434571"
+}
+```
+
+## Address Information
+
+### Original Data Model
+
+```json
+    "floor": "Ground floor",
+    "building": "Baines Wing",
+    "address": "University of Leeds, LS2 9JT",
+```
+
+### Schema.org model
+
+
+```json
+  "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "University of Leeds",
+    "addressRegion": "Leeds, West Yorkshire",
+    "postalCode": "LS2 9JT",
+    "streetAddress": "Ground Floor, Baines Wing"
+  },
+
+```
+
+## Opening Hours
+
+### Original Data Model
+
+```json
+"opening_hours": {
+    "monday": {
+        "open": true,
+        "from": "8:30",
+        "to": "15:00"
+    },
+    "tuesday": {
+        "open": true,
+        "from": "8:30",
+        "to": "15:00"
+    },
+    "wednesday": {
+        "open": true,
+        "from": "8:30",
+         "to": "15:00"
+    },
+    "thursday": {
+        "open": true,
+        "from": "8:30",
+        "to": "15:00"
+    },
+    "friday": {
+        "open": true,
+        "from": "8:30",
+        "to": "15:00"
+    },
+    "saturday": {
+        "open": false,
+        "from": "",
+        "to": ""
+    },
+    "sunday": {
+        "open": false,
+        "from": "",
+        "to": ""
+    }
+},
+```
+
+### Schema.org model - openingHoursSpecification
+
+* This does not explicitly cover closing times, so some additional processing is required to determine the open or closed status of a space
+* The time specification is `hh:mm:ss`, which will need parsing to get the format currently used in the application
+
+```json
+"openingHoursSpecification": [
+    {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": "https://schema.org/Monday",
+      "opens":  "08:30:00",
+      "closes":  "15:00:00",
+    },
+    {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": "https://schema.org/Tuesday",
+      "opens":  "08:30:00",
+      "closes":  "15:00:00"
+    },
+    {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek":  "https://schema.org/Wednesday",
+      "opens":  "08:30:00",
+      "closes":  "15:00:00"
+    },
+    {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": "https://schema.org/Thursday",
+      "opens":  "08:30:00",
+      "closes":  "15:00:00"
+    },
+    {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek":  "https://schema.org/Friday",
+      "opens":  "08:30:00",
+      "closes":  "15:00:00"
+    }
+]
+```
+
+## Tags / Keywords
+
+Tags are currently used sparingly in Spacefinder, but could be used to describe some of the existing filters, e.g. noise levels, atmosphere, work environment.
+
+### Existing schema
+
+```
+    "noise": "Animated discussion",
+    "work": [
+        "close",
+        "friends",
+        "group"
+    ],
+    "atmosphere": [
+        "relaxed",
+        "social",
+        "friendly",
+        "modern"
+    ]
+```
+
+### Using keywords
+
+```json
+"keywords": "Animated discussion,Where others are working,With friends,On a group project,Relaxed,Social,Friendly,Modern"
+```
+
+## Remaining properties
+
+I can't find any equivalence for these properties in schema.org in the [Place](https://schema.org/Place) schema, but it may be better to use more specific schemas for places (such as [Library](https://schema.org/Library), [CollegeOrUniversity](https://schema.org/CollegeOrUniversity), [LandmarksOrHistoricalBuildings](https://schema.org/LandmarksOrHistoricalBuildings), [CafeOrCoffeeShop](https://schema.org/CafeOrCoffeeShop)) as they tend to include more properties, having inherited them from other schemas (such as [Email](https://schema.org/email)).
+
+```json
+{
+    "campusmap_ref": "58",
+    "email_address": "gfal@leeds.ac.uk",
+    "disabled_access": true,
+    "twitter_screen_name": "GreatFoodLeeds",
+    "facebook_url": "https://www.facebook.com/greatfoodleeds",
+    "what3words": "///toned.duty.fats.",
+    "restricted": false,
+    "restriction": "",
+    "published": true,
+    "url_text": "Visit the Baines Wing Café web site",
+    "phone_text": "",
+    "space_type": "Café"
+}
+```
+
