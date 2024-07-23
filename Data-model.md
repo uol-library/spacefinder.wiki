@@ -8,8 +8,8 @@ The data model employed in spacefinder was taken largely from the one employed b
 {
   "@context": "https://schema.org",
   "@type": "Article",
-  "creativeWorkStatus": [Draft or Published]
-  "contentLocation": [Place]
+  "creativeWorkStatus": "Draft|Published"
+  "contentLocation": "[Place]"
 }
 ```
 
