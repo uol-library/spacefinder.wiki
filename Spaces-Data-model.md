@@ -296,9 +296,9 @@ As there is no Place type in schema.org for "General Seating Area", "IT Cluster"
 
 Spaces with restricted access described the nature of the restriction in the `access` field in the original schema, but the `publicAccess` field of a Place can only contain a boolean value. So if this is `false` (i.e. access is restricted) the `restriction` field is concatenated with the `access` field and stored here.
 
-I can't find any equivalence for these other properties in schema.org, so they are added as `additionalProperty` name/value pairs.
-
 ### Original schema
+
+I can't find any equivalence for these other properties in schema.org, so they are added as `additionalProperty` name/value pairs.
 
 ```json
 {
