@@ -271,16 +271,10 @@ Whereas more complex features are described by a [GeoShape](https://schema.org/G
 
 ## Contact Information
 
-Contact information in the current model is handled by the `email_address`, `phone_number`, `phone_text`, `twitter_screen_name` and `facebook_url`. These can be mapped to [ContactPoint](https://schema.org/ContactPoint) in schema.org, which is part of the [Organisation](https://schema.org/Organization) schema.
+Contact information in the current model is handled by the `email_address`, `phone_number`, `twitter_screen_name` and `facebook_url`. `email_address` and `phone_number` can be mapped to the Place directly (to `email` and `telephone`) - others can be mapped to [ContactPoint](https://schema.org/ContactPoint) in schema.org, all of which are part of the [Organisation](https://schema.org/Organization) schema.
 
 ```json
 [
-    {
-        "@type": "ContactPoint",
-        "contactType": "Customer Enquiries",
-        "email": "helpandsupport@luu.leeds.ac.uk"
-        "telephone": "0113 343 5555"
-    },
     {
         "@type": "ContactPoint",
         "contactType": "Follow us on facebook",
@@ -296,15 +290,41 @@ Contact information in the current model is handled by the `email_address`, `pho
 
 ## Remaining properties
 
-I can't find any equivalence for these properties in schema.org
+I can't find any equivalence for these properties in schema.org, so they are added as `additionalProperty` name/value pairs.
+
+### Original schema
 
 ```json
 {
     "campusmap_ref": "58",
     "disabled_access": true,
     "what3words": "///toned.duty.fats.",
-    "restricted": false,
     "restriction": "",
 }
 ```
+### Additional properties
 
+```json
+[
+    {
+        "@type": "PropertyValue",
+        "name": "",
+        "value": ""
+    },
+    {
+        "@type": "PropertyValue",
+        "name": "",
+        "value": ""
+    },
+    {
+        "@type": "PropertyValue",
+        "name": "",
+        "value": ""
+    },
+    {
+        "@type": "PropertyValue",
+        "name": "",
+        "value": ""
+    }
+]
+```
