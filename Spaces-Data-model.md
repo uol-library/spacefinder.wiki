@@ -55,11 +55,21 @@ These properties of the original Spacefinder data model can be mapped directly t
     },
     "url": "https://gfal.leeds.ac.uk/where-to-eat/cafes/baineswing/",
     "sameAs": "https://www.leeds.ac.uk/campusmap?location=18467",
-    "publicAccess": true,
-    "telephone": ""
+    "publicAccess": true
 }
 
 ```
+
+### Types of Place
+
+In order to use some properties which are only available in the Organisation schema (like `contactPoint`), we need to use more specific types of place for the `@type` context in the Article's `mainEntity`. These are mapped as follows:
+
+* Café - [CafeOrCoffeeShop](https://schema.org/CafeOrCoffeeShop)
+* Library - [Library](https://schema.org/Library)
+* IT Cluster - [MeetingRoom](https://schema.org/MeetingRoom)
+* General Seating Area - [CollegeOrUniversity](https://schema.org/CollegeOrUniversity)
+* Outdoor Seating Area - [Park](https://schema.org/Park)
+
 ## Features
 
 There are a few different classes of feature used in the current data model, relating to noise levels, atmosphere, suitability for different study types and amenities available. The easiest to map to schema.org are the `facilities`, using [amenityFeature](https://schema.org/amenityFeature).
@@ -72,14 +82,8 @@ There are a few different classes of feature used in the current data model, rel
         "daylight",
         "views",
         "signal",
-        "outdoor_seating",
-        "toilets",
-        "refreshments",
-        "computers",
-        "sockets",
         "wheelchair_accessible",
-        "bike_racks",
-        "gender_neutral_toilets"
+        "bike_racks"
     ],
 ```
 
@@ -113,37 +117,7 @@ Each facility is represented by a [LocationFeatureSpecification](https://schema.
         "alternateName": "signal",
         "value": true
     },
-    { 
-        "@type": "LocationFeatureSpecification",
-        "name": "Outdoor seating",
-        "alternateName": "outdoor_seating",
-        "value": true
-    },
-    { 
-        "@type": "LocationFeatureSpecification",
-        "name": "Toilets nearby",
-        "alternateName": "toilets",
-        "value": true
-    },
-    { 
-        "@type": "LocationFeatureSpecification",
-        "name": "Close to refreshments",
-        "alternateName": "refreshments",
-        "value": true
-    },
-    { 
-        "@type": "LocationFeatureSpecification",
-        "name": "Computers",
-        "alternateName": "computers",
-        "value": true
-    },
-    { 
-        "@type": "LocationFeatureSpecification",
-        "name": "Plug Sockets",
-        "alternateName": "sockets",
-        "value": true
-    },
-    { 
+   { 
         "@type": "LocationFeatureSpecification",
         "name": "Wheelchair accessible",
         "alternateName": "wheelchair_accessible",
@@ -154,13 +128,7 @@ Each facility is represented by a [LocationFeatureSpecification](https://schema.
         "name": "Bike racks",
         "alternateName": "bike_racks",
         "value": true
-    },
-    { 
-        "@type": "LocationFeatureSpecification",
-        "name": "Gender neutral toilets",
-        "alternateName": "gender_neutral_toilets",
-        "value": true
-    },
+    }
 ]
 ```
 
@@ -303,31 +271,29 @@ Whereas more complex features are described by a [GeoShape](https://schema.org/G
 ]
 ```
 
-## Tags / Keywords
+## Contact Information
 
-Tags are currently used sparingly in Spacefinder, but could be used to describe some of the existing filters, e.g. noise levels, atmosphere, work environment.
+Contact information in the current model is handled by the `email_address`, `phone_number`, `phone_text`, `twitter_screen_name` and `facebook_url`. These can be mapped to [ContactPoint](https://schema.org/ContactPoint) in schema.org, but the `contactPoint` property is not available for a Place. In order to use `contactPoint` the `type` must be one which inherits properties from [Organisation](https://schema.org/Organization) - like
 
-### Existing schema
-
-```
-    "noise": "Animated discussion",
-    "work": [
-        "close",
-        "friends",
-        "group"
-    ],
-    "atmosphere": [
-        "relaxed",
-        "social",
-        "friendly",
-        "modern"
-    ]
-```
-
-### Using keywords
-
-```json
-"keywords": "Animated discussion,Where others are working,With friends,On a group project,Relaxed,Social,Friendly,Modern"
+'''json
+[
+    {
+        "@type": "ContactPoint",
+        "contactType": "Customer Enquiries",
+        "email": "helpandsupport@luu.leeds.ac.uk"
+        "telephone": "0113 343 5555"
+    },
+    {
+        "@type": "ContactPoint",
+        "contactType": "Follow us on facebook",
+        "url": "https://www.facebook.com/leedsuniversityunion/"
+    },
+    {
+        "@type": "ContactPoint",
+        "contactType": "Follow us on X (formerly Twitter)",
+        "url": "https://twitter.com/LeedsUniUnion"
+    }
+]
 ```
 
 ## Remaining properties
@@ -337,7 +303,6 @@ I can't find any equivalence for these properties in schema.org in the [Place](h
 ```json
 {
     "campusmap_ref": "58",
-    "email_address": "gfal@leeds.ac.uk",
     "disabled_access": true,
     "twitter_screen_name": "GreatFoodLeeds",
     "facebook_url": "https://www.facebook.com/greatfoodleeds",
