@@ -271,9 +271,9 @@ Whereas more complex features are described by a [GeoShape](https://schema.org/G
 
 ## Contact Information
 
-Contact information in the current model is handled by the `email_address`, `phone_number`, `phone_text`, `twitter_screen_name` and `facebook_url`. These can be mapped to [ContactPoint](https://schema.org/ContactPoint) in schema.org, but the `contactPoint` property is not available for a Place. In order to use `contactPoint` the `type` must be one which inherits properties from [Organisation](https://schema.org/Organization) - like
+Contact information in the current model is handled by the `email_address`, `phone_number`, `phone_text`, `twitter_screen_name` and `facebook_url`. These can be mapped to [ContactPoint](https://schema.org/ContactPoint) in schema.org, which is part of the [Organisation](https://schema.org/Organization) schema.
 
-'''json
+```json
 [
     {
         "@type": "ContactPoint",
@@ -296,21 +296,15 @@ Contact information in the current model is handled by the `email_address`, `pho
 
 ## Remaining properties
 
-I can't find any equivalence for these properties in schema.org in the [Place](https://schema.org/Place) schema, but it may be better to use more specific schemas for places (such as [Library](https://schema.org/Library), [CollegeOrUniversity](https://schema.org/CollegeOrUniversity), [LandmarksOrHistoricalBuildings](https://schema.org/LandmarksOrHistoricalBuildings), [CafeOrCoffeeShop](https://schema.org/CafeOrCoffeeShop)) as they tend to include more properties, having inherited them from other schemas (such as [Email](https://schema.org/email)).
+I can't find any equivalence for these properties in schema.org
 
 ```json
 {
     "campusmap_ref": "58",
     "disabled_access": true,
-    "twitter_screen_name": "GreatFoodLeeds",
-    "facebook_url": "https://www.facebook.com/greatfoodleeds",
     "what3words": "///toned.duty.fats.",
     "restricted": false,
     "restriction": "",
-    "published": true,
-    "url_text": "Visit the Baines Wing Café web site",
-    "phone_text": "",
-    "space_type": "Café"
 }
 ```
 
