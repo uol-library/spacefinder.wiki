@@ -62,11 +62,13 @@ These properties of the original Spacefinder data model can be mapped directly t
 
 ### Types of Place
 
-In order to use some properties which are only available in the Organisation schema (like `contactPoint`), we need to use more specific types of place for the `@type` context in the Article's `mainEntity`. These are mapped as follows:
+In order to use some properties which are only available in the [Organisation](https://schema.org/Organization) schema (like `telephone`, `email` and `contactPoint`), we need to use more specific types of place for the `@type` context in the Article's `mainEntity`. These are mapped as follows:
 
 * Café - [CafeOrCoffeeShop](https://schema.org/CafeOrCoffeeShop)
 * Library - [Library](https://schema.org/Library)
 * IT Cluster, Seating areas - [CollegeOrUniversity](https://schema.org/CollegeOrUniversity)
+
+In order to distinguish between IT Clusters and indoor / outdoor seating areas, we need to use an `additionalProperty`.
 
 ## Features
 
@@ -298,7 +300,7 @@ I can't find any equivalence for these properties in schema.org, so they are add
 {
     "campusmap_ref": "58",
     "disabled_access": true,
-    "what3words": "///toned.duty.fats.",
+    "what3words": "///toned.duty.fats",
     "restriction": "",
 }
 ```
@@ -308,22 +310,27 @@ I can't find any equivalence for these properties in schema.org, so they are add
 [
     {
         "@type": "PropertyValue",
-        "name": "",
+        "name": "space_type",
+        "value": "IT Cluster"
+    },
+    {
+        "@type": "PropertyValue",
+        "name": "what3words",
+        "value": "///toned.duty.fats"
+    },
+    {
+        "@type": "PropertyValue",
+        "name": "restriction",
         "value": ""
     },
     {
         "@type": "PropertyValue",
-        "name": "",
+        "name": "campusmap_url",
         "value": ""
     },
     {
         "@type": "PropertyValue",
-        "name": "",
-        "value": ""
-    },
-    {
-        "@type": "PropertyValue",
-        "name": "",
+        "name": "campusmap_ref",
         "value": ""
     }
 ]
