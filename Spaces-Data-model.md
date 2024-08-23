@@ -292,16 +292,20 @@ Contact information in the current model is handled by the `email_address`, `pho
 
 ## Remaining properties
 
-I can't find any equivalence for these properties in schema.org, so they are added as `additionalProperty` name/value pairs.
+As there is no Place type in schema.org for "General Seating Area", "IT Cluster" or "Outdoor Seating Area", spaces classified as such are all treated as "CollegeOrUniversity" Place types, then these sub-types are given in the `space_type` property in `additionalProperty`.
+
+Spaces with restricted access described the nature of the restriction in the `access` field in the original schema, but the `publicAccess` field of a Place can only contain a boolean value. So if this is `false` (i.e. access is restricted) the `restriction` field is concatenated with the `access` field and stored here.
+
+I can't find any equivalence for these other properties in schema.org, so they are added as `additionalProperty` name/value pairs.
 
 ### Original schema
 
 ```json
 {
-    "campusmap_ref": "58",
-    "disabled_access": true,
+    "campusmap_url": "https://www.leeds.ac.uk/campusmap?location=17411",
+    "campusmap_ref": "83",
     "what3words": "///toned.duty.fats",
-    "restriction": "",
+    "restriction": "Library Card needed",
 }
 ```
 ### Additional properties
@@ -321,17 +325,17 @@ I can't find any equivalence for these properties in schema.org, so they are add
     {
         "@type": "PropertyValue",
         "name": "restriction",
-        "value": ""
+        "value": "University Staff and Students (library card needed)"
     },
     {
         "@type": "PropertyValue",
         "name": "campusmap_url",
-        "value": ""
+        "value": "https://www.leeds.ac.uk/campusmap?location=17411"
     },
     {
         "@type": "PropertyValue",
         "name": "campusmap_ref",
-        "value": ""
+        "value": "83"
     }
 ]
 ```
