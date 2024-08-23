@@ -66,9 +66,7 @@ In order to use some properties which are only available in the Organisation sch
 
 * Café - [CafeOrCoffeeShop](https://schema.org/CafeOrCoffeeShop)
 * Library - [Library](https://schema.org/Library)
-* IT Cluster - [MeetingRoom](https://schema.org/MeetingRoom)
-* General Seating Area - [CollegeOrUniversity](https://schema.org/CollegeOrUniversity)
-* Outdoor Seating Area - [Park](https://schema.org/Park)
+* IT Cluster, Seating areas - [CollegeOrUniversity](https://schema.org/CollegeOrUniversity)
 
 ## Features
 
