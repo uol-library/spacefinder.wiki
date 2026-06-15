@@ -18,8 +18,21 @@ The Javascript has been developed for this application in a modular way, but doe
 
 **Deadline: End December 2022**
 
-Release version 1.0
--------------------
+### Notes
+
+1. In light of widespread browser support for ESM, and the [modernisation of Leaflet in version 2.0](https://leafletjs.com/2025/05/18/leaflet-2.0.0-alpha.html), refactoring Spacefinder as an ESM application has become a priority.
+2. Use of transpilers, polyfills and minification has been suspended to allow redevelopment in vanilla Javascript.
+
+**Revised Deadline: September 2026**
+
+## Redevelop the UI
+
+A redesign of Spacefinder to use the University of Leeds Design System requires redevelopment of the UI collapsible list/map/filters panels of the original application in a more conventional two column layout. The adoption of this layout puts an additional requirement on the map element to be able to go "full screen" to facilitate easier clutter-free navigation on mobile devices.
+
+**Deadline: September 2026**
+
+## Release version 1.0
+
 This repository is unusual in that it contains both the code for spacefinder and the data for the application, which together produce https://spacefinder.leeds.ac.uk. Version 1.0.0 of spacefinder will be only code, with configuration, data and other assets removed to enable its use as a template to develop different versions of the application using different taxonomies and different metadata schemas.
 
-**Deadline: End December 2022**
+**Deadline: September 2026**
