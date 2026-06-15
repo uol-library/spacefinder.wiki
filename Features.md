@@ -5,7 +5,7 @@
 * Recreate the application as a static, single-page web application to increase its responsiveness to user interactions and provide instant feedback.
 * Add space sorting tools and additional filtering options as well as a text based search.
 
-These goals have been met in the [v0.1.0 release](https://github.com/uol-library/spacefinder-ui/releases/tag/v0.1.0)
+These goals have been met in the [v0.1.0 release](https://github.com/uol-library/spacefinder/releases/tag/v0.1.0)
 
 ## Changes made to the original application
 
@@ -29,7 +29,7 @@ The main impact is the facilitation of alternative methods to deliver the space 
 * The ability to search spaces by keyword, filter spaces to show only those currently open, and filter spaces by type has been added.
 * User feedback in the list view to show which search terms or filters are used, and allow them to be removed, has been added.
 * Some additional icons have been added to the custom font using [fontello](https://fontello.com/) (fontello configuration files have been added to the repository to facilitate further updates in future).
-* This version on GitHub Pages uses [NetlifyCMS](https://www.netlifycms.org/) to allow for easier editing of space data.
+
 
 
  
