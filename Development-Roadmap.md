@@ -10,7 +10,7 @@ In light of widespread browser support for ESM, and the [modernisation of Leafle
 4. Add the ability to load different datasets (with different schemas) into the application by using a data folder containing:
     - The data for each of the POIs in the dataset
     - Images used in the POIs for each element in the dataset
-    - Include all the data format specific JavaScript (building the filters and lists, hooking into geolocation, etc.) by using [on demand loading of modules](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/import#importing_on-demand_in_response_to_user_action)
+    - All data format specific JavaScript (building the filters and lists, hooking into geolocation, etc.) using [on demand loading of modules](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/import#importing_on-demand_in_response_to_user_action)
 
 **Revised Deadline: December 2026**
 
