@@ -1,3 +1,31 @@
+## Refactor Javascript
+
+In light of widespread browser support for ESM, and the [modernisation of Leaflet in version 2.0](https://leafletjs.com/2025/05/18/leaflet-2.0.0-alpha.html), refactoring Spacefinder as an ESM application in vanilla Javascript has become a priority. This also provides a way to load JavaScript which is specific to the data format
+
+### Proposed changes
+
+1. Use a new data format (based on schema.org) for space data
+2. Refactor JavaScript to use ESM and Leaflet 2.0 to create the basic map
+3. Use ESM plugins for full screen mode and geolocation to replace the current implementation of these features
+4. Add the ability to load different datasets (with different schemas) into the application by using a data folder containing:
+  - The data for each of the POIs in the dataset
+  - Images used in the POIs for each element in the dataset
+  - Use [on demand loading of modules](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/import#importing_on-demand_in_response_to_user_action) to include all the data format specific JavaScript (building the filters and list panels, hooking into geolocation, etc.)
+
+**Revised Deadline: December 2026**
+
+## Redevelop the UI
+
+A redesign of Spacefinder to use the University of Leeds Design System requires redevelopment of the UI collapsible list/map/filters panels of the original application in a more conventional layout. The adoption of this layout puts an additional requirement on the map element to be able to go "fullscreen" to facilitate easier clutter-free navigation on mobile devices. In fullscreen mode, all information needs to be presented as overlays and map controls.
+
+**Deadline: December 2026**
+
+## Release version 1.0
+
+Version 1.0.0 of spacefinder will include additional features
+
+**Deadline: December 2026**
+
 ## Improve Accessibility
 
 It is essential to improve the accessibility of the application so that it passes the WCAG 2.2 AA standard. The main development required in this respect is to improve support for screen reading software and improve keyboard navigation.
@@ -12,34 +40,4 @@ The use of marker clustering to allow the initial display of the map to be zoome
 
 **Deadline: End August 2022** - _achieved in **Release 0.2.0**
 
-## Refactor Javascript
-
-The Javascript has been developed for this application in a modular way, but does not currently use ECMAScript modules (ESM). Little effort is required to use ESM, and it would result in the ability to use [webpack](https://webpack.js.org/) and [babel](https://babeljs.io/) to transpile, polyfill, minify and bundle Javascript to increase browser support and performance.
-
-**Deadline: End December 2022**
-
-### Notes
-
-1. In light of widespread browser support for ESM, and the [modernisation of Leaflet in version 2.0](https://leafletjs.com/2025/05/18/leaflet-2.0.0-alpha.html), refactoring Spacefinder as an ESM application has become a priority.
-2. Use of transpilers, polyfills and minification has been suspended to allow redevelopment in vanilla Javascript.
-
-**Revised Deadline: September 2026**
-
-## Redevelop the UI
-
-A redesign of Spacefinder to use the University of Leeds Design System requires redevelopment of the UI collapsible list/map/filters panels of the original application in a more conventional two column layout. The adoption of this layout puts an additional requirement on the map element to be able to go "fullscreen" to facilitate easier clutter-free navigation on mobile devices. In fullscreen mode, all information needs to be presented as overlays and map controls.
-
-**Deadline: September 2026**
-
-## Add the ability to display more than one dataset
-
-Spacefinder currently displays one set of information and provides tools to filter and search through it. It would be simple to extend this so multiple datasets could be used and loaded separately (or even overlaid) on the map. Development is currently underway to model the [University Art Trail](https://library.leeds.ac.uk/downloads/download/165/public-art-trail) as an additional dataset within Spacefinder. Ideally this work will also involve standardisation of the data models for each dataset based on schema.org.
-
-**Deadline: November 2026**
-
-## Release version 1.0
-
-Version 1.0.0 of spacefinder will include additional features
-
-**Deadline: December 2026**
 
