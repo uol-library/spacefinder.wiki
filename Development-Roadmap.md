@@ -8,9 +8,9 @@ In light of widespread browser support for ESM, and the [modernisation of Leafle
 2. Refactor JavaScript to use ESM and Leaflet 2.0 to create the basic map
 3. Use ESM plugins for full screen mode and geolocation to replace the current implementation of these features
 4. Add the ability to load different datasets (with different schemas) into the application by using a data folder containing:
-  - The data for each of the POIs in the dataset
-  - Images used in the POIs for each element in the dataset
-  - Use [on demand loading of modules](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/import#importing_on-demand_in_response_to_user_action) to include all the data format specific JavaScript (building the filters and list panels, hooking into geolocation, etc.)
+    - The data for each of the POIs in the dataset
+    - Images used in the POIs for each element in the dataset
+    - Include all the data format specific JavaScript (building the filters and lists, hooking into geolocation, etc.) by using [on demand loading of modules](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/import#importing_on-demand_in_response_to_user_action)
 
 **Revised Deadline: December 2026**
 
