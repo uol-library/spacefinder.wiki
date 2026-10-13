@@ -4,7 +4,7 @@ The data model employed in spacefinder was taken largely from the one employed b
 
 ## Article information
 
-As each block of data relating to a space could be classified as an [Article](https://schema.org/Article) about that space, this seems the best choice for the class, with the [mainEntity](https://schema.org/mainEntity) being the [Place](https://schema.org/Place). This allows the application to use (creativeWorkStatus)[https://schema.org/creativeWorkStatus] to describe whether the space is published.
+As each block of data relating to a space could be classified as an [Article](https://schema.org/Article) about that space, this seems the best choice for the class, with the [mainEntity](https://schema.org/mainEntity) being the [Place](https://schema.org/Place). This allows the application to use [creativeWorkStatus](https://schema.org/creativeWorkStatus) to describe whether the space is published.
 
 ```json
 {
